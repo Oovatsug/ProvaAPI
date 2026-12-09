@@ -1,0 +1,21 @@
+{
+  "version": 2,
+  "dgSpecHash": "Io/nDxVtnKM=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\gusta\\source\\repos\\ProvaAPI\\ProvaAPI.API\\ProvaAPI.API.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\gusta\\.nuget\\packages\\microsoft.aspnetcore.openapi\\10.0.11\\microsoft.aspnetcore.openapi.10.0.11.nupkg.sha512",
+    "C:\\Users\\gusta\\.nuget\\packages\\microsoft.bcl.cryptography\\10.0.15\\microsoft.bcl.cryptography.10.0.15.nupkg.sha512",
+    "C:\\Users\\gusta\\.nuget\\packages\\microsoft.data.sqlclient\\8.0.0\\microsoft.data.sqlclient.8.0.0.nupkg.sha512",
+    "C:\\Users\\gusta\\.nuget\\packages\\microsoft.data.sqlclient.extensions.abstractions\\8.0.0\\microsoft.data.sqlclient.extensions.abstractions.8.0.0.nupkg.sha512",
+    "C:\\Users\\gusta\\.nuget\\packages\\microsoft.data.sqlclient.internal.logging\\8.0.0\\microsoft.data.sqlclient.internal.logging.8.0.0.nupkg.sha512",
+    "C:\\Users\\gusta\\.nuget\\packages\\microsoft.data.sqlclient.sni.runtime\\8.0.0\\microsoft.data.sqlclient.sni.runtime.8.0.0.nupkg.sha512",
+    "C:\\Users\\gusta\\.nuget\\packages\\microsoft.openapi\\2.7.5\\microsoft.openapi.2.7.5.nupkg.sha512",
+    "C:\\Users\\gusta\\.nuget\\packages\\microsoft.sqlserver.server\\1.0.0\\microsoft.sqlserver.server.1.0.0.nupkg.sha512",
+    "C:\\Users\\gusta\\.nuget\\packages\\swashbuckle.aspnetcore.swaggerui\\10.1.0\\swashbuckle.aspnetcore.swaggerui.10.1.0.nupkg.sha512",
+    "C:\\Users\\gusta\\.nuget\\packages\\system.configuration.configurationmanager\\10.0.15\\system.configuration.configurationmanager.10.0.15.nupkg.sha512",
+    "C:\\Users\\gusta\\.nuget\\packages\\system.security.cryptography.pkcs\\10.0.15\\system.security.cryptography.pkcs.10.0.15.nupkg.sha512",
+    "C:\\Users\\gusta\\.nuget\\packages\\system.security.cryptography.protecteddata\\10.0.15\\system.security.cryptography.protecteddata.10.0.15.nupkg.sha512"
+  ],
+  "logs": []
+}

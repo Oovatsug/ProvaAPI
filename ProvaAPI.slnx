@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="ProvaAPI.API/ProvaAPI.API.csproj" />
+  <Project Path="ProvaAPI.Domain/ProvaAPI.Domain.csproj" />
+  <Project Path="ProvaAPI.Infra/ProvaAPI.Infra.csproj" />
+  <Project Path="ProvaAPI.Service/ProvaAPI.Service.csproj" />
+</Solution>

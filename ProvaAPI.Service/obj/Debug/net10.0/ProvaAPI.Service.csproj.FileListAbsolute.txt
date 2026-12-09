@@ -1,0 +1,15 @@
+C:\Users\gusta\source\repos\ProvaAPI\ProvaAPI.Service\bin\Debug\net10.0\ProvaAPI.Service.deps.json
+C:\Users\gusta\source\repos\ProvaAPI\ProvaAPI.Service\bin\Debug\net10.0\ProvaAPI.Service.dll
+C:\Users\gusta\source\repos\ProvaAPI\ProvaAPI.Service\bin\Debug\net10.0\ProvaAPI.Service.pdb
+C:\Users\gusta\source\repos\ProvaAPI\ProvaAPI.Service\bin\Debug\net10.0\ProvaAPI.Domain.dll
+C:\Users\gusta\source\repos\ProvaAPI\ProvaAPI.Service\bin\Debug\net10.0\ProvaAPI.Domain.pdb
+C:\Users\gusta\source\repos\ProvaAPI\ProvaAPI.Service\obj\Debug\net10.0\ProvaAPI.Service.csproj.AssemblyReference.cache
+C:\Users\gusta\source\repos\ProvaAPI\ProvaAPI.Service\obj\Debug\net10.0\ProvaAPI.Service.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\gusta\source\repos\ProvaAPI\ProvaAPI.Service\obj\Debug\net10.0\ProvaAPI.Service.AssemblyInfoInputs.cache
+C:\Users\gusta\source\repos\ProvaAPI\ProvaAPI.Service\obj\Debug\net10.0\ProvaAPI.Service.AssemblyInfo.cs
+C:\Users\gusta\source\repos\ProvaAPI\ProvaAPI.Service\obj\Debug\net10.0\ProvaAPI.Service.csproj.CoreCompileInputs.cache
+C:\Users\gusta\source\repos\ProvaAPI\ProvaAPI.Service\obj\Debug\net10.0\ProvaAPI.CBC29D0D.Up2Date
+C:\Users\gusta\source\repos\ProvaAPI\ProvaAPI.Service\obj\Debug\net10.0\ProvaAPI.Service.dll
+C:\Users\gusta\source\repos\ProvaAPI\ProvaAPI.Service\obj\Debug\net10.0\refint\ProvaAPI.Service.dll
+C:\Users\gusta\source\repos\ProvaAPI\ProvaAPI.Service\obj\Debug\net10.0\ProvaAPI.Service.pdb
+C:\Users\gusta\source\repos\ProvaAPI\ProvaAPI.Service\obj\Debug\net10.0\ref\ProvaAPI.Service.dll
